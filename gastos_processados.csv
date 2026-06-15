@@ -1,0 +1,813 @@
+data,descricao,valor,categoria,tipo,valor_abs,ano_mes,mes_nome
+2025-06-15,Aluguel,-1500.0,Moradia,Gasto,1500.0,2025-06,2025-06
+2025-06-15,Amazon Prime,-14.9,Assinaturas,Gasto,14.9,2025-06,2025-06
+2025-06-16,Conta de Luz CPFL,-95.09,Moradia,Gasto,95.09,2025-06,2025-06
+2025-06-16,Spotify,-21.9,Assinaturas,Gasto,21.9,2025-06,2025-06
+2025-06-16,Uber,-10.78,Transporte,Gasto,10.78,2025-06,2025-06
+2025-06-17,99 App,-28.65,Transporte,Gasto,28.65,2025-06,2025-06
+2025-06-18,Netflix,-39.9,Assinaturas,Gasto,39.9,2025-06,2025-06
+2025-06-19,Spotify,-21.9,Assinaturas,Gasto,21.9,2025-06,2025-06
+2025-06-20,Salario - Empresa XYZ,4500.0,Receita,Receita,4500.0,2025-06,2025-06
+2025-06-21,Academia SmartFit,-109.9,Saude,Gasto,109.9,2025-06,2025-06
+2025-06-22,Supermercado Pao de Acucar,-326.74,Mercado,Gasto,326.74,2025-06,2025-06
+2025-06-22,Padaria do Bairro,-22.43,Alimentacao,Gasto,22.43,2025-06,2025-06
+2025-06-22,Padaria do Bairro,-38.74,Alimentacao,Gasto,38.74,2025-06,2025-06
+2025-06-22,iFood,-89.95,Alimentacao,Gasto,89.95,2025-06,2025-06
+2025-06-22,iFood,-83.73,Alimentacao,Gasto,83.73,2025-06,2025-06
+2025-06-23,Conta de Agua Sabesp,-57.49,Moradia,Gasto,57.49,2025-06,2025-06
+2025-06-23,Amazon,-710.49,Compras,Gasto,710.49,2025-06,2025-06
+2025-06-23,Internet Vivo,-99.9,Assinaturas,Gasto,99.9,2025-06,2025-06
+2025-06-24,99 App,-9.7,Transporte,Gasto,9.7,2025-06,2025-06
+2025-06-26,Posto Shell,-239.86,Transporte,Gasto,239.86,2025-06,2025-06
+2025-06-27,iFood,-36.37,Alimentacao,Gasto,36.37,2025-06,2025-06
+2025-06-28,Restaurante Outback,-189.26,Alimentacao,Gasto,189.26,2025-06,2025-06
+2025-06-28,Internet Vivo,-99.9,Assinaturas,Gasto,99.9,2025-06,2025-06
+2025-06-29,Uber Eats,-49.13,Alimentacao,Gasto,49.13,2025-06,2025-06
+2025-06-29,Farmacia Drogasil,-107.25,Saude,Gasto,107.25,2025-06,2025-06
+2025-06-29,Farmacia Drogasil,-121.45,Saude,Gasto,121.45,2025-06,2025-06
+2025-06-30,Drogaria Sao Paulo,-63.09,Saude,Gasto,63.09,2025-06,2025-06
+2025-06-30,Conta de Agua Sabesp,-94.35,Moradia,Gasto,94.35,2025-06,2025-06
+2025-07-01,Padaria do Bairro,-19.16,Alimentacao,Gasto,19.16,2025-07,2025-07
+2025-07-03,Uber Eats,-47.29,Alimentacao,Gasto,47.29,2025-07,2025-07
+2025-07-04,Padaria do Bairro,-19.29,Alimentacao,Gasto,19.29,2025-07,2025-07
+2025-07-04,Academia SmartFit,-109.9,Saude,Gasto,109.9,2025-07,2025-07
+2025-07-04,Aluguel,-1500.0,Moradia,Gasto,1500.0,2025-07,2025-07
+2025-07-05,iFood,-45.53,Alimentacao,Gasto,45.53,2025-07,2025-07
+2025-07-06,Spotify,-21.9,Assinaturas,Gasto,21.9,2025-07,2025-07
+2025-07-06,iFood,-80.32,Alimentacao,Gasto,80.32,2025-07,2025-07
+2025-07-07,99 App,-32.59,Transporte,Gasto,32.59,2025-07,2025-07
+2025-07-07,Farmacia Drogasil,-64.05,Saude,Gasto,64.05,2025-07,2025-07
+2025-07-07,Padaria do Bairro,-43.17,Alimentacao,Gasto,43.17,2025-07,2025-07
+2025-07-09,Uber,-21.21,Transporte,Gasto,21.21,2025-07,2025-07
+2025-07-09,Padaria do Bairro,-32.23,Alimentacao,Gasto,32.23,2025-07,2025-07
+2025-07-10,iFood,-80.55,Alimentacao,Gasto,80.55,2025-07,2025-07
+2025-07-11,Posto Ipiranga,-176.13,Transporte,Gasto,176.13,2025-07,2025-07
+2025-07-12,iFood,-64.06,Alimentacao,Gasto,64.06,2025-07,2025-07
+2025-07-13,Carrefour,-322.32,Mercado,Gasto,322.32,2025-07,2025-07
+2025-07-13,iFood,-55.73,Alimentacao,Gasto,55.73,2025-07,2025-07
+2025-07-14,Posto Shell,-190.38,Transporte,Gasto,190.38,2025-07,2025-07
+2025-07-14,Uber,-25.13,Transporte,Gasto,25.13,2025-07,2025-07
+2025-07-14,Cinema Cinemark,-56.56,Lazer,Gasto,56.56,2025-07,2025-07
+2025-07-15,Internet Vivo,-99.9,Assinaturas,Gasto,99.9,2025-07,2025-07
+2025-07-15,Padaria do Bairro,-31.65,Alimentacao,Gasto,31.65,2025-07,2025-07
+2025-07-16,Padaria do Bairro,-35.85,Alimentacao,Gasto,35.85,2025-07,2025-07
+2025-07-16,Posto Shell,-193.18,Transporte,Gasto,193.18,2025-07,2025-07
+2025-07-16,Farmacia Drogasil,-152.45,Saude,Gasto,152.45,2025-07,2025-07
+2025-07-16,Cinema Cinemark,-62.24,Lazer,Gasto,62.24,2025-07,2025-07
+2025-07-17,Cinema Cinemark,-41.07,Lazer,Gasto,41.07,2025-07,2025-07
+2025-07-17,Academia SmartFit,-109.9,Saude,Gasto,109.9,2025-07,2025-07
+2025-07-17,Padaria do Bairro,-34.91,Alimentacao,Gasto,34.91,2025-07,2025-07
+2025-07-17,Carrefour,-116.85,Mercado,Gasto,116.85,2025-07,2025-07
+2025-07-18,Conta de Agua Sabesp,-62.23,Moradia,Gasto,62.23,2025-07,2025-07
+2025-07-18,Uber,-40.72,Transporte,Gasto,40.72,2025-07,2025-07
+2025-07-19,99 App,-7.54,Transporte,Gasto,7.54,2025-07,2025-07
+2025-07-20,Farmacia Drogasil,-26.46,Saude,Gasto,26.46,2025-07,2025-07
+2025-07-20,Salario - Empresa XYZ,4500.0,Receita,Receita,4500.0,2025-07,2025-07
+2025-07-20,Drogaria Sao Paulo,-107.33,Saude,Gasto,107.33,2025-07,2025-07
+2025-07-20,Conta de Luz CPFL,-201.7,Moradia,Gasto,201.7,2025-07,2025-07
+2025-07-21,99 App,-35.37,Transporte,Gasto,35.37,2025-07,2025-07
+2025-07-22,Carrefour,-328.0,Mercado,Gasto,328.0,2025-07,2025-07
+2025-07-22,Spotify,-21.9,Assinaturas,Gasto,21.9,2025-07,2025-07
+2025-07-22,Uber,-13.02,Transporte,Gasto,13.02,2025-07,2025-07
+2025-07-22,Restaurante Outback,-139.83,Alimentacao,Gasto,139.83,2025-07,2025-07
+2025-07-23,Uber Eats,-67.66,Alimentacao,Gasto,67.66,2025-07,2025-07
+2025-07-23,Netflix,-39.9,Assinaturas,Gasto,39.9,2025-07,2025-07
+2025-07-23,Aluguel,-1500.0,Moradia,Gasto,1500.0,2025-07,2025-07
+2025-07-23,Conta de Agua Sabesp,-77.47,Moradia,Gasto,77.47,2025-07,2025-07
+2025-07-23,Supermercado Pao de Acucar,-300.26,Mercado,Gasto,300.26,2025-07,2025-07
+2025-07-24,Carrefour,-182.52,Mercado,Gasto,182.52,2025-07,2025-07
+2025-07-24,Posto Ipiranga,-166.96,Transporte,Gasto,166.96,2025-07,2025-07
+2025-07-24,Padaria do Bairro,-20.98,Alimentacao,Gasto,20.98,2025-07,2025-07
+2025-07-25,Spotify,-21.9,Assinaturas,Gasto,21.9,2025-07,2025-07
+2025-07-25,iFood,-86.87,Alimentacao,Gasto,86.87,2025-07,2025-07
+2025-07-25,Carrefour,-230.76,Mercado,Gasto,230.76,2025-07,2025-07
+2025-07-26,Cinema Cinemark,-33.67,Lazer,Gasto,33.67,2025-07,2025-07
+2025-07-28,Internet Vivo,-99.9,Assinaturas,Gasto,99.9,2025-07,2025-07
+2025-07-28,Carrefour,-245.96,Mercado,Gasto,245.96,2025-07,2025-07
+2025-07-28,Amazon,-467.05,Compras,Gasto,467.05,2025-07,2025-07
+2025-07-28,Uber,-34.23,Transporte,Gasto,34.23,2025-07,2025-07
+2025-07-29,99 App,-35.11,Transporte,Gasto,35.11,2025-07,2025-07
+2025-07-30,Posto Shell,-229.18,Transporte,Gasto,229.18,2025-07,2025-07
+2025-07-30,Aluguel,-1500.0,Moradia,Gasto,1500.0,2025-07,2025-07
+2025-07-31,Posto Ipiranga,-248.35,Transporte,Gasto,248.35,2025-07,2025-07
+2025-08-01,iFood,-78.22,Alimentacao,Gasto,78.22,2025-08,2025-08
+2025-08-01,Cinema Cinemark,-72.31,Lazer,Gasto,72.31,2025-08,2025-08
+2025-08-02,Padaria do Bairro,-12.64,Alimentacao,Gasto,12.64,2025-08,2025-08
+2025-08-03,Padaria do Bairro,-14.75,Alimentacao,Gasto,14.75,2025-08,2025-08
+2025-08-03,Padaria do Bairro,-15.47,Alimentacao,Gasto,15.47,2025-08,2025-08
+2025-08-03,Conta de Agua Sabesp,-55.23,Moradia,Gasto,55.23,2025-08,2025-08
+2025-08-04,iFood,-87.21,Alimentacao,Gasto,87.21,2025-08,2025-08
+2025-08-04,Conta de Agua Sabesp,-108.48,Moradia,Gasto,108.48,2025-08,2025-08
+2025-08-04,99 App,-17.52,Transporte,Gasto,17.52,2025-08,2025-08
+2025-08-05,Carrefour,-262.38,Mercado,Gasto,262.38,2025-08,2025-08
+2025-08-05,99 App,-14.68,Transporte,Gasto,14.68,2025-08,2025-08
+2025-08-06,Uber,-10.29,Transporte,Gasto,10.29,2025-08,2025-08
+2025-08-08,Uber Eats,-63.4,Alimentacao,Gasto,63.4,2025-08,2025-08
+2025-08-08,Cinema Cinemark,-73.02,Lazer,Gasto,73.02,2025-08,2025-08
+2025-08-09,Carrefour,-206.37,Mercado,Gasto,206.37,2025-08,2025-08
+2025-08-09,Conta de Luz CPFL,-172.12,Moradia,Gasto,172.12,2025-08,2025-08
+2025-08-09,Supermercado Pao de Acucar,-168.76,Mercado,Gasto,168.76,2025-08,2025-08
+2025-08-09,Padaria do Bairro,-18.97,Alimentacao,Gasto,18.97,2025-08,2025-08
+2025-08-11,Posto Ipiranga,-230.5,Transporte,Gasto,230.5,2025-08,2025-08
+2025-08-12,Supermercado Pao de Acucar,-244.69,Mercado,Gasto,244.69,2025-08,2025-08
+2025-08-12,99 App,-22.63,Transporte,Gasto,22.63,2025-08,2025-08
+2025-08-12,Posto Shell,-155.74,Transporte,Gasto,155.74,2025-08,2025-08
+2025-08-12,Carrefour,-285.86,Mercado,Gasto,285.86,2025-08,2025-08
+2025-08-12,Spotify,-21.9,Assinaturas,Gasto,21.9,2025-08,2025-08
+2025-08-12,Restaurante Outback,-207.15,Alimentacao,Gasto,207.15,2025-08,2025-08
+2025-08-13,Carrefour,-345.11,Mercado,Gasto,345.11,2025-08,2025-08
+2025-08-13,iFood,-37.67,Alimentacao,Gasto,37.67,2025-08,2025-08
+2025-08-13,Posto Shell,-204.07,Transporte,Gasto,204.07,2025-08,2025-08
+2025-08-14,Internet Vivo,-99.9,Assinaturas,Gasto,99.9,2025-08,2025-08
+2025-08-14,Posto Ipiranga,-273.17,Transporte,Gasto,273.17,2025-08,2025-08
+2025-08-15,Amazon,-252.87,Compras,Gasto,252.87,2025-08,2025-08
+2025-08-16,Supermercado Pao de Acucar,-116.43,Mercado,Gasto,116.43,2025-08,2025-08
+2025-08-17,Farmacia Drogasil,-79.75,Saude,Gasto,79.75,2025-08,2025-08
+2025-08-18,Posto Shell,-129.67,Transporte,Gasto,129.67,2025-08,2025-08
+2025-08-18,Conta de Agua Sabesp,-46.3,Moradia,Gasto,46.3,2025-08,2025-08
+2025-08-19,Spotify,-21.9,Assinaturas,Gasto,21.9,2025-08,2025-08
+2025-08-19,Academia SmartFit,-109.9,Saude,Gasto,109.9,2025-08,2025-08
+2025-08-19,Aluguel,-1500.0,Moradia,Gasto,1500.0,2025-08,2025-08
+2025-08-19,Supermercado Pao de Acucar,-153.48,Mercado,Gasto,153.48,2025-08,2025-08
+2025-08-19,Salario - Empresa XYZ,4500.0,Receita,Receita,4500.0,2025-08,2025-08
+2025-08-20,Conta de Luz CPFL,-109.97,Moradia,Gasto,109.97,2025-08,2025-08
+2025-08-20,Padaria do Bairro,-17.28,Alimentacao,Gasto,17.28,2025-08,2025-08
+2025-08-20,Netflix,-39.9,Assinaturas,Gasto,39.9,2025-08,2025-08
+2025-08-21,iFood,-80.65,Alimentacao,Gasto,80.65,2025-08,2025-08
+2025-08-22,Cinema Cinemark,-36.07,Lazer,Gasto,36.07,2025-08,2025-08
+2025-08-22,Academia SmartFit,-109.9,Saude,Gasto,109.9,2025-08,2025-08
+2025-08-22,Posto Shell,-232.68,Transporte,Gasto,232.68,2025-08,2025-08
+2025-08-22,Netflix,-39.9,Assinaturas,Gasto,39.9,2025-08,2025-08
+2025-08-22,Supermercado Pao de Acucar,-127.3,Mercado,Gasto,127.3,2025-08,2025-08
+2025-08-23,iFood,-48.62,Alimentacao,Gasto,48.62,2025-08,2025-08
+2025-08-24,Posto Shell,-208.03,Transporte,Gasto,208.03,2025-08,2025-08
+2025-08-24,Posto Shell,-142.25,Transporte,Gasto,142.25,2025-08,2025-08
+2025-08-25,Amazon,-627.57,Compras,Gasto,627.57,2025-08,2025-08
+2025-08-25,Posto Shell,-181.66,Transporte,Gasto,181.66,2025-08,2025-08
+2025-08-25,iFood,-34.07,Alimentacao,Gasto,34.07,2025-08,2025-08
+2025-08-26,Uber,-17.83,Transporte,Gasto,17.83,2025-08,2025-08
+2025-08-27,Carrefour,-145.46,Mercado,Gasto,145.46,2025-08,2025-08
+2025-08-27,Amazon Prime,-14.9,Assinaturas,Gasto,14.9,2025-08,2025-08
+2025-08-27,Internet Vivo,-99.9,Assinaturas,Gasto,99.9,2025-08,2025-08
+2025-08-28,iFood,-80.09,Alimentacao,Gasto,80.09,2025-08,2025-08
+2025-08-28,Aluguel,-1500.0,Moradia,Gasto,1500.0,2025-08,2025-08
+2025-08-28,Internet Vivo,-99.9,Assinaturas,Gasto,99.9,2025-08,2025-08
+2025-08-29,99 App,-36.88,Transporte,Gasto,36.88,2025-08,2025-08
+2025-08-30,iFood,-35.1,Alimentacao,Gasto,35.1,2025-08,2025-08
+2025-08-30,Conta de Agua Sabesp,-81.55,Moradia,Gasto,81.55,2025-08,2025-08
+2025-09-01,Cinema Cinemark,-52.99,Lazer,Gasto,52.99,2025-09,2025-09
+2025-09-01,Carrefour,-76.41,Mercado,Gasto,76.41,2025-09,2025-09
+2025-09-01,Uber,-8.75,Transporte,Gasto,8.75,2025-09,2025-09
+2025-09-01,99 App,-12.73,Transporte,Gasto,12.73,2025-09,2025-09
+2025-09-01,Uber,-22.17,Transporte,Gasto,22.17,2025-09,2025-09
+2025-09-02,Carrefour,-270.1,Mercado,Gasto,270.1,2025-09,2025-09
+2025-09-02,iFood,-55.52,Alimentacao,Gasto,55.52,2025-09,2025-09
+2025-09-03,Spotify,-21.9,Assinaturas,Gasto,21.9,2025-09,2025-09
+2025-09-03,Cinema Cinemark,-63.88,Lazer,Gasto,63.88,2025-09,2025-09
+2025-09-04,Farmacia Drogasil,-95.26,Saude,Gasto,95.26,2025-09,2025-09
+2025-09-05,Farmacia Drogasil,-71.31,Saude,Gasto,71.31,2025-09,2025-09
+2025-09-06,Uber,-21.94,Transporte,Gasto,21.94,2025-09,2025-09
+2025-09-07,Uber,-27.86,Transporte,Gasto,27.86,2025-09,2025-09
+2025-09-07,Netflix,-39.9,Assinaturas,Gasto,39.9,2025-09,2025-09
+2025-09-07,Farmacia Drogasil,-182.44,Saude,Gasto,182.44,2025-09,2025-09
+2025-09-07,Padaria do Bairro,-41.93,Alimentacao,Gasto,41.93,2025-09,2025-09
+2025-09-09,Conta de Agua Sabesp,-116.79,Moradia,Gasto,116.79,2025-09,2025-09
+2025-09-10,Amazon Prime,-14.9,Assinaturas,Gasto,14.9,2025-09,2025-09
+2025-09-12,Uber Eats,-49.31,Alimentacao,Gasto,49.31,2025-09,2025-09
+2025-09-12,Internet Vivo,-99.9,Assinaturas,Gasto,99.9,2025-09,2025-09
+2025-09-12,iFood,-72.29,Alimentacao,Gasto,72.29,2025-09,2025-09
+2025-09-13,Farmacia Drogasil,-195.72,Saude,Gasto,195.72,2025-09,2025-09
+2025-09-13,Amazon,-534.74,Compras,Gasto,534.74,2025-09,2025-09
+2025-09-13,Cinema Cinemark,-38.75,Lazer,Gasto,38.75,2025-09,2025-09
+2025-09-14,Conta de Luz CPFL,-226.85,Moradia,Gasto,226.85,2025-09,2025-09
+2025-09-14,iFood,-87.93,Alimentacao,Gasto,87.93,2025-09,2025-09
+2025-09-14,Academia SmartFit,-109.9,Saude,Gasto,109.9,2025-09,2025-09
+2025-09-14,Spotify,-21.9,Assinaturas,Gasto,21.9,2025-09,2025-09
+2025-09-15,iFood,-62.17,Alimentacao,Gasto,62.17,2025-09,2025-09
+2025-09-16,Internet Vivo,-99.9,Assinaturas,Gasto,99.9,2025-09,2025-09
+2025-09-16,Carrefour,-308.72,Mercado,Gasto,308.72,2025-09,2025-09
+2025-09-16,iFood,-79.57,Alimentacao,Gasto,79.57,2025-09,2025-09
+2025-09-17,Carrefour,-176.55,Mercado,Gasto,176.55,2025-09,2025-09
+2025-09-18,Uber Eats,-28.61,Alimentacao,Gasto,28.61,2025-09,2025-09
+2025-09-18,Salario - Empresa XYZ,4500.0,Receita,Receita,4500.0,2025-09,2025-09
+2025-09-18,Netflix,-39.9,Assinaturas,Gasto,39.9,2025-09,2025-09
+2025-09-19,Restaurante Outback,-228.52,Alimentacao,Gasto,228.52,2025-09,2025-09
+2025-09-19,Carrefour,-88.09,Mercado,Gasto,88.09,2025-09,2025-09
+2025-09-19,Supermercado Pao de Acucar,-376.5,Mercado,Gasto,376.5,2025-09,2025-09
+2025-09-20,Farmacia Drogasil,-36.64,Saude,Gasto,36.64,2025-09,2025-09
+2025-09-20,Padaria do Bairro,-29.47,Alimentacao,Gasto,29.47,2025-09,2025-09
+2025-09-20,Conta de Agua Sabesp,-70.41,Moradia,Gasto,70.41,2025-09,2025-09
+2025-09-21,Posto Shell,-146.11,Transporte,Gasto,146.11,2025-09,2025-09
+2025-09-21,Farmacia Drogasil,-104.24,Saude,Gasto,104.24,2025-09,2025-09
+2025-09-22,Padaria do Bairro,-31.22,Alimentacao,Gasto,31.22,2025-09,2025-09
+2025-09-22,Restaurante Outback,-246.69,Alimentacao,Gasto,246.69,2025-09,2025-09
+2025-09-22,Aluguel,-1500.0,Moradia,Gasto,1500.0,2025-09,2025-09
+2025-09-22,Carrefour,-235.23,Mercado,Gasto,235.23,2025-09,2025-09
+2025-09-24,99 App,-34.9,Transporte,Gasto,34.9,2025-09,2025-09
+2025-09-24,Padaria do Bairro,-18.99,Alimentacao,Gasto,18.99,2025-09,2025-09
+2025-09-24,Restaurante Outback,-216.66,Alimentacao,Gasto,216.66,2025-09,2025-09
+2025-09-25,Posto Shell,-183.1,Transporte,Gasto,183.1,2025-09,2025-09
+2025-09-25,Netflix,-39.9,Assinaturas,Gasto,39.9,2025-09,2025-09
+2025-09-25,iFood,-34.11,Alimentacao,Gasto,34.11,2025-09,2025-09
+2025-09-27,Uber Eats,-27.47,Alimentacao,Gasto,27.47,2025-09,2025-09
+2025-09-27,Drogaria Sao Paulo,-113.14,Saude,Gasto,113.14,2025-09,2025-09
+2025-09-27,Carrefour,-168.02,Mercado,Gasto,168.02,2025-09,2025-09
+2025-09-30,Uber,-18.42,Transporte,Gasto,18.42,2025-09,2025-09
+2025-10-01,iFood,-46.54,Alimentacao,Gasto,46.54,2025-10,2025-10
+2025-10-01,Posto Ipiranga,-137.4,Transporte,Gasto,137.4,2025-10,2025-10
+2025-10-01,Posto Shell,-281.8,Transporte,Gasto,281.8,2025-10,2025-10
+2025-10-02,Uber Eats,-28.3,Alimentacao,Gasto,28.3,2025-10,2025-10
+2025-10-02,Amazon,-572.11,Compras,Gasto,572.11,2025-10,2025-10
+2025-10-02,Uber,-25.97,Transporte,Gasto,25.97,2025-10,2025-10
+2025-10-04,Supermercado Pao de Acucar,-132.02,Mercado,Gasto,132.02,2025-10,2025-10
+2025-10-04,Amazon,-647.54,Compras,Gasto,647.54,2025-10,2025-10
+2025-10-04,99 App,-7.1,Transporte,Gasto,7.1,2025-10,2025-10
+2025-10-06,Farmacia Drogasil,-154.24,Saude,Gasto,154.24,2025-10,2025-10
+2025-10-06,Aluguel,-1500.0,Moradia,Gasto,1500.0,2025-10,2025-10
+2025-10-06,Conta de Luz CPFL,-104.89,Moradia,Gasto,104.89,2025-10,2025-10
+2025-10-06,Farmacia Drogasil,-174.55,Saude,Gasto,174.55,2025-10,2025-10
+2025-10-07,Uber,-21.38,Transporte,Gasto,21.38,2025-10,2025-10
+2025-10-07,Netflix,-39.9,Assinaturas,Gasto,39.9,2025-10,2025-10
+2025-10-08,Posto Ipiranga,-187.53,Transporte,Gasto,187.53,2025-10,2025-10
+2025-10-09,Posto Shell,-259.07,Transporte,Gasto,259.07,2025-10,2025-10
+2025-10-10,Restaurante Outback,-84.4,Alimentacao,Gasto,84.4,2025-10,2025-10
+2025-10-10,Supermercado Pao de Acucar,-255.91,Mercado,Gasto,255.91,2025-10,2025-10
+2025-10-10,Uber,-27.71,Transporte,Gasto,27.71,2025-10,2025-10
+2025-10-12,Uber,-15.99,Transporte,Gasto,15.99,2025-10,2025-10
+2025-10-13,Padaria do Bairro,-23.41,Alimentacao,Gasto,23.41,2025-10,2025-10
+2025-10-13,iFood,-24.76,Alimentacao,Gasto,24.76,2025-10,2025-10
+2025-10-14,Internet Vivo,-99.9,Assinaturas,Gasto,99.9,2025-10,2025-10
+2025-10-14,Uber Eats,-66.69,Alimentacao,Gasto,66.69,2025-10,2025-10
+2025-10-14,Carrefour,-280.61,Mercado,Gasto,280.61,2025-10,2025-10
+2025-10-14,iFood,-75.3,Alimentacao,Gasto,75.3,2025-10,2025-10
+2025-10-14,Farmacia Drogasil,-32.75,Saude,Gasto,32.75,2025-10,2025-10
+2025-10-14,Amazon,-742.84,Compras,Gasto,742.84,2025-10,2025-10
+2025-10-14,iFood,-45.5,Alimentacao,Gasto,45.5,2025-10,2025-10
+2025-10-15,Academia SmartFit,-109.9,Saude,Gasto,109.9,2025-10,2025-10
+2025-10-15,99 App,-9.68,Transporte,Gasto,9.68,2025-10,2025-10
+2025-10-15,Uber Eats,-52.4,Alimentacao,Gasto,52.4,2025-10,2025-10
+2025-10-16,Uber,-27.9,Transporte,Gasto,27.9,2025-10,2025-10
+2025-10-16,Drogaria Sao Paulo,-26.15,Saude,Gasto,26.15,2025-10,2025-10
+2025-10-16,Conta de Luz CPFL,-175.46,Moradia,Gasto,175.46,2025-10,2025-10
+2025-10-17,Spotify,-21.9,Assinaturas,Gasto,21.9,2025-10,2025-10
+2025-10-17,Amazon,-610.83,Compras,Gasto,610.83,2025-10,2025-10
+2025-10-17,Restaurante Outback,-221.2,Alimentacao,Gasto,221.2,2025-10,2025-10
+2025-10-18,Salario - Empresa XYZ,4500.0,Receita,Receita,4500.0,2025-10,2025-10
+2025-10-18,Netflix,-39.9,Assinaturas,Gasto,39.9,2025-10,2025-10
+2025-10-18,Aluguel,-1500.0,Moradia,Gasto,1500.0,2025-10,2025-10
+2025-10-19,Carrefour,-122.92,Mercado,Gasto,122.92,2025-10,2025-10
+2025-10-19,Drogaria Sao Paulo,-33.12,Saude,Gasto,33.12,2025-10,2025-10
+2025-10-19,Netflix,-39.9,Assinaturas,Gasto,39.9,2025-10,2025-10
+2025-10-19,iFood,-22.17,Alimentacao,Gasto,22.17,2025-10,2025-10
+2025-10-19,Conta de Agua Sabesp,-53.07,Moradia,Gasto,53.07,2025-10,2025-10
+2025-10-20,Drogaria Sao Paulo,-20.27,Saude,Gasto,20.27,2025-10,2025-10
+2025-10-20,Cinema Cinemark,-40.5,Lazer,Gasto,40.5,2025-10,2025-10
+2025-10-21,Uber,-15.03,Transporte,Gasto,15.03,2025-10,2025-10
+2025-10-21,Farmacia Drogasil,-110.97,Saude,Gasto,110.97,2025-10,2025-10
+2025-10-21,Cinema Cinemark,-72.3,Lazer,Gasto,72.3,2025-10,2025-10
+2025-10-21,Conta de Agua Sabesp,-51.07,Moradia,Gasto,51.07,2025-10,2025-10
+2025-10-22,Amazon Prime,-14.9,Assinaturas,Gasto,14.9,2025-10,2025-10
+2025-10-23,Netflix,-39.9,Assinaturas,Gasto,39.9,2025-10,2025-10
+2025-10-23,Supermercado Pao de Acucar,-251.81,Mercado,Gasto,251.81,2025-10,2025-10
+2025-10-23,Uber,-25.06,Transporte,Gasto,25.06,2025-10,2025-10
+2025-10-24,Supermercado Pao de Acucar,-204.83,Mercado,Gasto,204.83,2025-10,2025-10
+2025-10-25,Drogaria Sao Paulo,-52.26,Saude,Gasto,52.26,2025-10,2025-10
+2025-10-26,Posto Shell,-149.61,Transporte,Gasto,149.61,2025-10,2025-10
+2025-10-27,Supermercado Pao de Acucar,-246.59,Mercado,Gasto,246.59,2025-10,2025-10
+2025-10-28,Padaria do Bairro,-22.57,Alimentacao,Gasto,22.57,2025-10,2025-10
+2025-10-28,Supermercado Pao de Acucar,-394.86,Mercado,Gasto,394.86,2025-10,2025-10
+2025-10-28,Uber Eats,-28.37,Alimentacao,Gasto,28.37,2025-10,2025-10
+2025-10-28,Restaurante Outback,-82.68,Alimentacao,Gasto,82.68,2025-10,2025-10
+2025-10-28,Padaria do Bairro,-33.88,Alimentacao,Gasto,33.88,2025-10,2025-10
+2025-10-29,Supermercado Pao de Acucar,-325.7,Mercado,Gasto,325.7,2025-10,2025-10
+2025-10-29,Farmacia Drogasil,-165.93,Saude,Gasto,165.93,2025-10,2025-10
+2025-10-29,Carrefour,-56.0,Mercado,Gasto,56.0,2025-10,2025-10
+2025-10-29,Supermercado Pao de Acucar,-206.36,Mercado,Gasto,206.36,2025-10,2025-10
+2025-10-31,Posto Shell,-240.57,Transporte,Gasto,240.57,2025-10,2025-10
+2025-11-01,99 App,-25.55,Transporte,Gasto,25.55,2025-11,2025-11
+2025-11-01,Cinema Cinemark,-54.41,Lazer,Gasto,54.41,2025-11,2025-11
+2025-11-02,Amazon Prime,-14.9,Assinaturas,Gasto,14.9,2025-11,2025-11
+2025-11-02,Uber,-43.39,Transporte,Gasto,43.39,2025-11,2025-11
+2025-11-02,Carrefour,-133.87,Mercado,Gasto,133.87,2025-11,2025-11
+2025-11-02,Uber Eats,-54.62,Alimentacao,Gasto,54.62,2025-11,2025-11
+2025-11-02,iFood,-57.39,Alimentacao,Gasto,57.39,2025-11,2025-11
+2025-11-04,Posto Shell,-272.87,Transporte,Gasto,272.87,2025-11,2025-11
+2025-11-04,Drogaria Sao Paulo,-115.52,Saude,Gasto,115.52,2025-11,2025-11
+2025-11-04,Carrefour,-241.97,Mercado,Gasto,241.97,2025-11,2025-11
+2025-11-05,Restaurante Outback,-239.64,Alimentacao,Gasto,239.64,2025-11,2025-11
+2025-11-06,Cinema Cinemark,-57.6,Lazer,Gasto,57.6,2025-11,2025-11
+2025-11-07,iFood,-50.09,Alimentacao,Gasto,50.09,2025-11,2025-11
+2025-11-07,iFood,-20.86,Alimentacao,Gasto,20.86,2025-11,2025-11
+2025-11-08,Posto Ipiranga,-241.32,Transporte,Gasto,241.32,2025-11,2025-11
+2025-11-08,Cinema Cinemark,-67.26,Lazer,Gasto,67.26,2025-11,2025-11
+2025-11-09,Padaria do Bairro,-40.24,Alimentacao,Gasto,40.24,2025-11,2025-11
+2025-11-09,99 App,-29.59,Transporte,Gasto,29.59,2025-11,2025-11
+2025-11-09,Restaurante Outback,-220.12,Alimentacao,Gasto,220.12,2025-11,2025-11
+2025-11-10,Uber Eats,-61.21,Alimentacao,Gasto,61.21,2025-11,2025-11
+2025-11-10,Conta de Luz CPFL,-119.81,Moradia,Gasto,119.81,2025-11,2025-11
+2025-11-10,Supermercado Pao de Acucar,-274.05,Mercado,Gasto,274.05,2025-11,2025-11
+2025-11-11,iFood,-23.82,Alimentacao,Gasto,23.82,2025-11,2025-11
+2025-11-12,Internet Vivo,-99.9,Assinaturas,Gasto,99.9,2025-11,2025-11
+2025-11-12,Spotify,-21.9,Assinaturas,Gasto,21.9,2025-11,2025-11
+2025-11-13,Uber Eats,-31.97,Alimentacao,Gasto,31.97,2025-11,2025-11
+2025-11-13,Padaria do Bairro,-35.55,Alimentacao,Gasto,35.55,2025-11,2025-11
+2025-11-13,Amazon,-99.4,Compras,Gasto,99.4,2025-11,2025-11
+2025-11-14,Internet Vivo,-99.9,Assinaturas,Gasto,99.9,2025-11,2025-11
+2025-11-14,Amazon Prime,-14.9,Assinaturas,Gasto,14.9,2025-11,2025-11
+2025-11-14,Aluguel,-1500.0,Moradia,Gasto,1500.0,2025-11,2025-11
+2025-11-15,Conta de Luz CPFL,-132.84,Moradia,Gasto,132.84,2025-11,2025-11
+2025-11-15,Supermercado Pao de Acucar,-285.09,Mercado,Gasto,285.09,2025-11,2025-11
+2025-11-15,Uber Eats,-58.27,Alimentacao,Gasto,58.27,2025-11,2025-11
+2025-11-15,Farmacia Drogasil,-149.56,Saude,Gasto,149.56,2025-11,2025-11
+2025-11-15,Netflix,-39.9,Assinaturas,Gasto,39.9,2025-11,2025-11
+2025-11-16,Posto Shell,-172.18,Transporte,Gasto,172.18,2025-11,2025-11
+2025-11-17,Carrefour,-185.3,Mercado,Gasto,185.3,2025-11,2025-11
+2025-11-17,Netflix,-39.9,Assinaturas,Gasto,39.9,2025-11,2025-11
+2025-11-17,Salario - Empresa XYZ,4500.0,Receita,Receita,4500.0,2025-11,2025-11
+2025-11-17,Uber,-38.01,Transporte,Gasto,38.01,2025-11,2025-11
+2025-11-17,Aluguel,-1500.0,Moradia,Gasto,1500.0,2025-11,2025-11
+2025-11-18,Academia SmartFit,-109.9,Saude,Gasto,109.9,2025-11,2025-11
+2025-11-19,iFood,-31.61,Alimentacao,Gasto,31.61,2025-11,2025-11
+2025-11-20,Farmacia Drogasil,-76.81,Saude,Gasto,76.81,2025-11,2025-11
+2025-11-20,Cinema Cinemark,-62.32,Lazer,Gasto,62.32,2025-11,2025-11
+2025-11-20,Padaria do Bairro,-46.67,Alimentacao,Gasto,46.67,2025-11,2025-11
+2025-11-20,Aluguel,-1500.0,Moradia,Gasto,1500.0,2025-11,2025-11
+2025-11-21,iFood,-21.8,Alimentacao,Gasto,21.8,2025-11,2025-11
+2025-11-21,Posto Ipiranga,-259.8,Transporte,Gasto,259.8,2025-11,2025-11
+2025-11-21,Conta de Luz CPFL,-116.2,Moradia,Gasto,116.2,2025-11,2025-11
+2025-11-21,Conta de Agua Sabesp,-113.05,Moradia,Gasto,113.05,2025-11,2025-11
+2025-11-22,Supermercado Pao de Acucar,-305.36,Mercado,Gasto,305.36,2025-11,2025-11
+2025-11-22,iFood,-50.42,Alimentacao,Gasto,50.42,2025-11,2025-11
+2025-11-22,Amazon,-76.94,Compras,Gasto,76.94,2025-11,2025-11
+2025-11-22,iFood,-21.33,Alimentacao,Gasto,21.33,2025-11,2025-11
+2025-11-22,Internet Vivo,-99.9,Assinaturas,Gasto,99.9,2025-11,2025-11
+2025-11-24,Farmacia Drogasil,-88.4,Saude,Gasto,88.4,2025-11,2025-11
+2025-11-25,Uber Eats,-61.47,Alimentacao,Gasto,61.47,2025-11,2025-11
+2025-11-27,iFood,-50.24,Alimentacao,Gasto,50.24,2025-11,2025-11
+2025-11-28,iFood,-21.46,Alimentacao,Gasto,21.46,2025-11,2025-11
+2025-11-28,Posto Shell,-105.79,Transporte,Gasto,105.79,2025-11,2025-11
+2025-11-28,Uber,-19.53,Transporte,Gasto,19.53,2025-11,2025-11
+2025-11-29,Restaurante Outback,-167.64,Alimentacao,Gasto,167.64,2025-11,2025-11
+2025-11-29,Drogaria Sao Paulo,-85.02,Saude,Gasto,85.02,2025-11,2025-11
+2025-11-29,Padaria do Bairro,-47.73,Alimentacao,Gasto,47.73,2025-11,2025-11
+2025-11-30,Posto Shell,-175.34,Transporte,Gasto,175.34,2025-11,2025-11
+2025-12-01,Carrefour,-45.16,Mercado,Gasto,45.16,2025-12,2025-12
+2025-12-01,iFood,-87.57,Alimentacao,Gasto,87.57,2025-12,2025-12
+2025-12-02,iFood,-60.73,Alimentacao,Gasto,60.73,2025-12,2025-12
+2025-12-02,Uber Eats,-27.28,Alimentacao,Gasto,27.28,2025-12,2025-12
+2025-12-02,Farmacia Drogasil,-24.46,Saude,Gasto,24.46,2025-12,2025-12
+2025-12-02,Amazon Prime,-14.9,Assinaturas,Gasto,14.9,2025-12,2025-12
+2025-12-02,iFood,-22.72,Alimentacao,Gasto,22.72,2025-12,2025-12
+2025-12-03,Restaurante Outback,-237.84,Alimentacao,Gasto,237.84,2025-12,2025-12
+2025-12-03,Padaria do Bairro,-19.38,Alimentacao,Gasto,19.38,2025-12,2025-12
+2025-12-04,Padaria do Bairro,-46.08,Alimentacao,Gasto,46.08,2025-12,2025-12
+2025-12-04,Amazon Prime,-14.9,Assinaturas,Gasto,14.9,2025-12,2025-12
+2025-12-04,Carrefour,-49.0,Mercado,Gasto,49.0,2025-12,2025-12
+2025-12-05,Supermercado Pao de Acucar,-328.21,Mercado,Gasto,328.21,2025-12,2025-12
+2025-12-05,Uber,-21.04,Transporte,Gasto,21.04,2025-12,2025-12
+2025-12-05,Uber Eats,-38.28,Alimentacao,Gasto,38.28,2025-12,2025-12
+2025-12-05,Cinema Cinemark,-49.37,Lazer,Gasto,49.37,2025-12,2025-12
+2025-12-06,Uber,-23.53,Transporte,Gasto,23.53,2025-12,2025-12
+2025-12-06,Posto Shell,-290.23,Transporte,Gasto,290.23,2025-12,2025-12
+2025-12-08,Supermercado Pao de Acucar,-393.06,Mercado,Gasto,393.06,2025-12,2025-12
+2025-12-08,Posto Shell,-243.67,Transporte,Gasto,243.67,2025-12,2025-12
+2025-12-08,Academia SmartFit,-109.9,Saude,Gasto,109.9,2025-12,2025-12
+2025-12-10,Farmacia Drogasil,-43.94,Saude,Gasto,43.94,2025-12,2025-12
+2025-12-10,Padaria do Bairro,-22.68,Alimentacao,Gasto,22.68,2025-12,2025-12
+2025-12-10,Drogaria Sao Paulo,-28.91,Saude,Gasto,28.91,2025-12,2025-12
+2025-12-11,Amazon,-739.58,Compras,Gasto,739.58,2025-12,2025-12
+2025-12-11,Uber,-41.98,Transporte,Gasto,41.98,2025-12,2025-12
+2025-12-11,Amazon,-70.11,Compras,Gasto,70.11,2025-12,2025-12
+2025-12-12,Carrefour,-178.61,Mercado,Gasto,178.61,2025-12,2025-12
+2025-12-12,Amazon,-207.19,Compras,Gasto,207.19,2025-12,2025-12
+2025-12-12,Uber Eats,-52.02,Alimentacao,Gasto,52.02,2025-12,2025-12
+2025-12-12,Supermercado Pao de Acucar,-52.06,Mercado,Gasto,52.06,2025-12,2025-12
+2025-12-13,Drogaria Sao Paulo,-102.5,Saude,Gasto,102.5,2025-12,2025-12
+2025-12-13,Cinema Cinemark,-47.12,Lazer,Gasto,47.12,2025-12,2025-12
+2025-12-14,Internet Vivo,-99.9,Assinaturas,Gasto,99.9,2025-12,2025-12
+2025-12-15,Supermercado Pao de Acucar,-236.78,Mercado,Gasto,236.78,2025-12,2025-12
+2025-12-16,99 App,-23.3,Transporte,Gasto,23.3,2025-12,2025-12
+2025-12-17,iFood,-59.33,Alimentacao,Gasto,59.33,2025-12,2025-12
+2025-12-17,Aluguel,-1500.0,Moradia,Gasto,1500.0,2025-12,2025-12
+2025-12-17,Carrefour,-152.17,Mercado,Gasto,152.17,2025-12,2025-12
+2025-12-17,Carrefour,-113.19,Mercado,Gasto,113.19,2025-12,2025-12
+2025-12-17,Salario - Empresa XYZ,4500.0,Receita,Receita,4500.0,2025-12,2025-12
+2025-12-18,Conta de Luz CPFL,-95.34,Moradia,Gasto,95.34,2025-12,2025-12
+2025-12-19,Carrefour,-313.56,Mercado,Gasto,313.56,2025-12,2025-12
+2025-12-19,Spotify,-21.9,Assinaturas,Gasto,21.9,2025-12,2025-12
+2025-12-19,Netflix,-39.9,Assinaturas,Gasto,39.9,2025-12,2025-12
+2025-12-19,Uber,-27.96,Transporte,Gasto,27.96,2025-12,2025-12
+2025-12-20,Academia SmartFit,-109.9,Saude,Gasto,109.9,2025-12,2025-12
+2025-12-20,99 App,-11.08,Transporte,Gasto,11.08,2025-12,2025-12
+2025-12-21,Cinema Cinemark,-57.28,Lazer,Gasto,57.28,2025-12,2025-12
+2025-12-21,Farmacia Drogasil,-178.27,Saude,Gasto,178.27,2025-12,2025-12
+2025-12-21,Conta de Luz CPFL,-176.24,Moradia,Gasto,176.24,2025-12,2025-12
+2025-12-21,Conta de Agua Sabesp,-74.27,Moradia,Gasto,74.27,2025-12,2025-12
+2025-12-21,Uber Eats,-30.88,Alimentacao,Gasto,30.88,2025-12,2025-12
+2025-12-22,Drogaria Sao Paulo,-31.67,Saude,Gasto,31.67,2025-12,2025-12
+2025-12-22,Supermercado Pao de Acucar,-273.49,Mercado,Gasto,273.49,2025-12,2025-12
+2025-12-22,Carrefour,-270.82,Mercado,Gasto,270.82,2025-12,2025-12
+2025-12-22,iFood,-53.64,Alimentacao,Gasto,53.64,2025-12,2025-12
+2025-12-23,iFood,-47.08,Alimentacao,Gasto,47.08,2025-12,2025-12
+2025-12-23,99 App,-39.82,Transporte,Gasto,39.82,2025-12,2025-12
+2025-12-23,Carrefour,-246.18,Mercado,Gasto,246.18,2025-12,2025-12
+2025-12-23,Conta de Agua Sabesp,-63.47,Moradia,Gasto,63.47,2025-12,2025-12
+2025-12-23,Carrefour,-162.9,Mercado,Gasto,162.9,2025-12,2025-12
+2025-12-24,Academia SmartFit,-109.9,Saude,Gasto,109.9,2025-12,2025-12
+2025-12-24,Carrefour,-86.26,Mercado,Gasto,86.26,2025-12,2025-12
+2025-12-25,Carrefour,-324.31,Mercado,Gasto,324.31,2025-12,2025-12
+2025-12-26,Carrefour,-144.63,Mercado,Gasto,144.63,2025-12,2025-12
+2025-12-26,Uber,-32.6,Transporte,Gasto,32.6,2025-12,2025-12
+2025-12-27,Uber,-33.95,Transporte,Gasto,33.95,2025-12,2025-12
+2025-12-27,Posto Shell,-194.6,Transporte,Gasto,194.6,2025-12,2025-12
+2025-12-27,Uber Eats,-41.85,Alimentacao,Gasto,41.85,2025-12,2025-12
+2025-12-27,Uber,-30.55,Transporte,Gasto,30.55,2025-12,2025-12
+2025-12-28,Uber Eats,-35.75,Alimentacao,Gasto,35.75,2025-12,2025-12
+2025-12-28,Uber,-9.87,Transporte,Gasto,9.87,2025-12,2025-12
+2025-12-29,Amazon,-718.87,Compras,Gasto,718.87,2025-12,2025-12
+2026-01-01,Uber Eats,-56.43,Alimentacao,Gasto,56.43,2026-01,2026-01
+2026-01-02,iFood,-89.5,Alimentacao,Gasto,89.5,2026-01,2026-01
+2026-01-02,Posto Ipiranga,-157.34,Transporte,Gasto,157.34,2026-01,2026-01
+2026-01-03,Conta de Agua Sabesp,-97.86,Moradia,Gasto,97.86,2026-01,2026-01
+2026-01-03,Restaurante Outback,-169.07,Alimentacao,Gasto,169.07,2026-01,2026-01
+2026-01-03,Padaria do Bairro,-11.82,Alimentacao,Gasto,11.82,2026-01,2026-01
+2026-01-04,Academia SmartFit,-109.9,Saude,Gasto,109.9,2026-01,2026-01
+2026-01-04,Padaria do Bairro,-38.15,Alimentacao,Gasto,38.15,2026-01,2026-01
+2026-01-04,Posto Ipiranga,-106.54,Transporte,Gasto,106.54,2026-01,2026-01
+2026-01-05,99 App,-28.78,Transporte,Gasto,28.78,2026-01,2026-01
+2026-01-05,Magazine Luiza,-606.77,Compras,Gasto,606.77,2026-01,2026-01
+2026-01-05,Conta de Agua Sabesp,-74.96,Moradia,Gasto,74.96,2026-01,2026-01
+2026-01-06,iFood,-53.53,Alimentacao,Gasto,53.53,2026-01,2026-01
+2026-01-06,Amazon,-311.77,Compras,Gasto,311.77,2026-01,2026-01
+2026-01-06,Padaria do Bairro,-21.53,Alimentacao,Gasto,21.53,2026-01,2026-01
+2026-01-09,Padaria do Bairro,-12.57,Alimentacao,Gasto,12.57,2026-01,2026-01
+2026-01-09,Posto Ipiranga,-115.41,Transporte,Gasto,115.41,2026-01,2026-01
+2026-01-11,Carrefour,-115.7,Mercado,Gasto,115.7,2026-01,2026-01
+2026-01-11,Padaria do Bairro,-24.17,Alimentacao,Gasto,24.17,2026-01,2026-01
+2026-01-11,iFood,-31.26,Alimentacao,Gasto,31.26,2026-01,2026-01
+2026-01-12,Internet Vivo,-99.9,Assinaturas,Gasto,99.9,2026-01,2026-01
+2026-01-12,Spotify,-21.9,Assinaturas,Gasto,21.9,2026-01,2026-01
+2026-01-12,Uber Eats,-48.46,Alimentacao,Gasto,48.46,2026-01,2026-01
+2026-01-13,Academia SmartFit,-109.9,Saude,Gasto,109.9,2026-01,2026-01
+2026-01-13,99 App,-33.07,Transporte,Gasto,33.07,2026-01,2026-01
+2026-01-13,Netflix,-39.9,Assinaturas,Gasto,39.9,2026-01,2026-01
+2026-01-14,Aluguel,-1500.0,Moradia,Gasto,1500.0,2026-01,2026-01
+2026-01-15,Posto Shell,-178.0,Transporte,Gasto,178.0,2026-01,2026-01
+2026-01-15,Posto Shell,-109.55,Transporte,Gasto,109.55,2026-01,2026-01
+2026-01-16,Salario - Empresa XYZ,4500.0,Receita,Receita,4500.0,2026-01,2026-01
+2026-01-16,99 App,-38.39,Transporte,Gasto,38.39,2026-01,2026-01
+2026-01-17,Conta de Luz CPFL,-216.73,Moradia,Gasto,216.73,2026-01,2026-01
+2026-01-17,Conta de Agua Sabesp,-87.71,Moradia,Gasto,87.71,2026-01,2026-01
+2026-01-18,Carrefour,-262.92,Mercado,Gasto,262.92,2026-01,2026-01
+2026-01-18,99 App,-9.73,Transporte,Gasto,9.73,2026-01,2026-01
+2026-01-19,Farmacia Drogasil,-181.47,Saude,Gasto,181.47,2026-01,2026-01
+2026-01-20,Conta de Luz CPFL,-145.55,Moradia,Gasto,145.55,2026-01,2026-01
+2026-01-20,Amazon,-472.06,Compras,Gasto,472.06,2026-01,2026-01
+2026-01-20,99 App,-11.74,Transporte,Gasto,11.74,2026-01,2026-01
+2026-01-23,Uber Eats,-58.6,Alimentacao,Gasto,58.6,2026-01,2026-01
+2026-01-24,Carrefour,-72.82,Mercado,Gasto,72.82,2026-01,2026-01
+2026-01-25,Spotify,-21.9,Assinaturas,Gasto,21.9,2026-01,2026-01
+2026-01-25,Uber,-30.48,Transporte,Gasto,30.48,2026-01,2026-01
+2026-01-25,Conta de Agua Sabesp,-53.24,Moradia,Gasto,53.24,2026-01,2026-01
+2026-01-26,Farmacia Drogasil,-177.35,Saude,Gasto,177.35,2026-01,2026-01
+2026-01-27,Uber Eats,-32.27,Alimentacao,Gasto,32.27,2026-01,2026-01
+2026-01-27,Padaria do Bairro,-29.43,Alimentacao,Gasto,29.43,2026-01,2026-01
+2026-01-27,Restaurante Outback,-241.51,Alimentacao,Gasto,241.51,2026-01,2026-01
+2026-01-27,99 App,-37.47,Transporte,Gasto,37.47,2026-01,2026-01
+2026-01-27,Restaurante Outback,-134.78,Alimentacao,Gasto,134.78,2026-01,2026-01
+2026-01-27,iFood,-25.71,Alimentacao,Gasto,25.71,2026-01,2026-01
+2026-01-28,iFood,-45.94,Alimentacao,Gasto,45.94,2026-01,2026-01
+2026-01-28,Carrefour,-318.59,Mercado,Gasto,318.59,2026-01,2026-01
+2026-01-29,Carrefour,-321.12,Mercado,Gasto,321.12,2026-01,2026-01
+2026-01-29,Farmacia Drogasil,-34.74,Saude,Gasto,34.74,2026-01,2026-01
+2026-01-29,Posto Shell,-159.13,Transporte,Gasto,159.13,2026-01,2026-01
+2026-01-30,Amazon,-615.11,Compras,Gasto,615.11,2026-01,2026-01
+2026-01-30,iFood,-24.45,Alimentacao,Gasto,24.45,2026-01,2026-01
+2026-01-30,Uber Eats,-52.48,Alimentacao,Gasto,52.48,2026-01,2026-01
+2026-01-30,99 App,-13.28,Transporte,Gasto,13.28,2026-01,2026-01
+2026-01-30,Carrefour,-260.67,Mercado,Gasto,260.67,2026-01,2026-01
+2026-01-31,Uber,-31.93,Transporte,Gasto,31.93,2026-01,2026-01
+2026-01-31,99 App,-24.24,Transporte,Gasto,24.24,2026-01,2026-01
+2026-01-31,iFood,-30.74,Alimentacao,Gasto,30.74,2026-01,2026-01
+2026-02-01,Magazine Luiza,-361.78,Compras,Gasto,361.78,2026-02,2026-02
+2026-02-02,Internet Vivo,-99.9,Assinaturas,Gasto,99.9,2026-02,2026-02
+2026-02-02,Farmacia Drogasil,-94.49,Saude,Gasto,94.49,2026-02,2026-02
+2026-02-03,Carrefour,-199.11,Mercado,Gasto,199.11,2026-02,2026-02
+2026-02-03,Restaurante Outback,-210.64,Alimentacao,Gasto,210.64,2026-02,2026-02
+2026-02-04,Uber,-12.99,Transporte,Gasto,12.99,2026-02,2026-02
+2026-02-04,Conta de Agua Sabesp,-66.45,Moradia,Gasto,66.45,2026-02,2026-02
+2026-02-05,Uber,-43.06,Transporte,Gasto,43.06,2026-02,2026-02
+2026-02-05,Supermercado Pao de Acucar,-384.84,Mercado,Gasto,384.84,2026-02,2026-02
+2026-02-06,Uber,-14.79,Transporte,Gasto,14.79,2026-02,2026-02
+2026-02-06,Posto Ipiranga,-277.2,Transporte,Gasto,277.2,2026-02,2026-02
+2026-02-07,99 App,-21.88,Transporte,Gasto,21.88,2026-02,2026-02
+2026-02-07,Posto Ipiranga,-213.03,Transporte,Gasto,213.03,2026-02,2026-02
+2026-02-08,Carrefour,-246.72,Mercado,Gasto,246.72,2026-02,2026-02
+2026-02-08,99 App,-29.04,Transporte,Gasto,29.04,2026-02,2026-02
+2026-02-10,Spotify,-21.9,Assinaturas,Gasto,21.9,2026-02,2026-02
+2026-02-10,Internet Vivo,-99.9,Assinaturas,Gasto,99.9,2026-02,2026-02
+2026-02-10,Carrefour,-288.87,Mercado,Gasto,288.87,2026-02,2026-02
+2026-02-10,99 App,-14.89,Transporte,Gasto,14.89,2026-02,2026-02
+2026-02-10,Spotify,-21.9,Assinaturas,Gasto,21.9,2026-02,2026-02
+2026-02-10,Posto Shell,-187.95,Transporte,Gasto,187.95,2026-02,2026-02
+2026-02-10,Supermercado Pao de Acucar,-291.28,Mercado,Gasto,291.28,2026-02,2026-02
+2026-02-11,Supermercado Pao de Acucar,-321.24,Mercado,Gasto,321.24,2026-02,2026-02
+2026-02-11,Uber,-18.61,Transporte,Gasto,18.61,2026-02,2026-02
+2026-02-11,Internet Vivo,-99.9,Assinaturas,Gasto,99.9,2026-02,2026-02
+2026-02-11,Posto Ipiranga,-112.42,Transporte,Gasto,112.42,2026-02,2026-02
+2026-02-11,Supermercado Pao de Acucar,-295.68,Mercado,Gasto,295.68,2026-02,2026-02
+2026-02-12,Academia SmartFit,-109.9,Saude,Gasto,109.9,2026-02,2026-02
+2026-02-12,Carrefour,-106.25,Mercado,Gasto,106.25,2026-02,2026-02
+2026-02-12,Uber Eats,-55.91,Alimentacao,Gasto,55.91,2026-02,2026-02
+2026-02-13,Cinema Cinemark,-67.18,Lazer,Gasto,67.18,2026-02,2026-02
+2026-02-13,Uber,-9.71,Transporte,Gasto,9.71,2026-02,2026-02
+2026-02-14,iFood,-88.72,Alimentacao,Gasto,88.72,2026-02,2026-02
+2026-02-14,Posto Ipiranga,-258.11,Transporte,Gasto,258.11,2026-02,2026-02
+2026-02-14,Uber Eats,-36.36,Alimentacao,Gasto,36.36,2026-02,2026-02
+2026-02-15,Conta de Luz CPFL,-210.14,Moradia,Gasto,210.14,2026-02,2026-02
+2026-02-15,Posto Shell,-299.92,Transporte,Gasto,299.92,2026-02,2026-02
+2026-02-15,Salario - Empresa XYZ,4500.0,Receita,Receita,4500.0,2026-02,2026-02
+2026-02-16,99 App,-34.21,Transporte,Gasto,34.21,2026-02,2026-02
+2026-02-16,Conta de Agua Sabesp,-48.92,Moradia,Gasto,48.92,2026-02,2026-02
+2026-02-17,iFood,-50.77,Alimentacao,Gasto,50.77,2026-02,2026-02
+2026-02-17,Padaria do Bairro,-26.62,Alimentacao,Gasto,26.62,2026-02,2026-02
+2026-02-17,Aluguel,-1500.0,Moradia,Gasto,1500.0,2026-02,2026-02
+2026-02-17,Uber,-16.01,Transporte,Gasto,16.01,2026-02,2026-02
+2026-02-18,99 App,-32.66,Transporte,Gasto,32.66,2026-02,2026-02
+2026-02-18,Academia SmartFit,-109.9,Saude,Gasto,109.9,2026-02,2026-02
+2026-02-18,Netflix,-39.9,Assinaturas,Gasto,39.9,2026-02,2026-02
+2026-02-19,Padaria do Bairro,-45.5,Alimentacao,Gasto,45.5,2026-02,2026-02
+2026-02-20,Padaria do Bairro,-38.68,Alimentacao,Gasto,38.68,2026-02,2026-02
+2026-02-20,Farmacia Drogasil,-137.89,Saude,Gasto,137.89,2026-02,2026-02
+2026-02-20,Supermercado Pao de Acucar,-347.35,Mercado,Gasto,347.35,2026-02,2026-02
+2026-02-21,Uber Eats,-37.85,Alimentacao,Gasto,37.85,2026-02,2026-02
+2026-02-21,Padaria do Bairro,-15.05,Alimentacao,Gasto,15.05,2026-02,2026-02
+2026-02-21,iFood,-24.57,Alimentacao,Gasto,24.57,2026-02,2026-02
+2026-02-22,iFood,-22.6,Alimentacao,Gasto,22.6,2026-02,2026-02
+2026-02-23,Supermercado Pao de Acucar,-67.69,Mercado,Gasto,67.69,2026-02,2026-02
+2026-02-24,Posto Shell,-171.93,Transporte,Gasto,171.93,2026-02,2026-02
+2026-02-24,Carrefour,-312.51,Mercado,Gasto,312.51,2026-02,2026-02
+2026-02-24,Carrefour,-238.09,Mercado,Gasto,238.09,2026-02,2026-02
+2026-02-26,Uber,-30.39,Transporte,Gasto,30.39,2026-02,2026-02
+2026-02-26,Uber,-26.84,Transporte,Gasto,26.84,2026-02,2026-02
+2026-02-26,Padaria do Bairro,-47.71,Alimentacao,Gasto,47.71,2026-02,2026-02
+2026-02-27,iFood,-60.89,Alimentacao,Gasto,60.89,2026-02,2026-02
+2026-02-27,Amazon,-629.16,Compras,Gasto,629.16,2026-02,2026-02
+2026-02-27,Posto Shell,-181.08,Transporte,Gasto,181.08,2026-02,2026-02
+2026-02-28,Spotify,-21.9,Assinaturas,Gasto,21.9,2026-02,2026-02
+2026-02-28,Restaurante Outback,-202.28,Alimentacao,Gasto,202.28,2026-02,2026-02
+2026-02-28,iFood,-78.01,Alimentacao,Gasto,78.01,2026-02,2026-02
+2026-02-28,iFood,-86.17,Alimentacao,Gasto,86.17,2026-02,2026-02
+2026-03-01,Spotify,-21.9,Assinaturas,Gasto,21.9,2026-03,2026-03
+2026-03-02,Drogaria Sao Paulo,-90.24,Saude,Gasto,90.24,2026-03,2026-03
+2026-03-02,Restaurante Outback,-166.24,Alimentacao,Gasto,166.24,2026-03,2026-03
+2026-03-03,Posto Shell,-133.63,Transporte,Gasto,133.63,2026-03,2026-03
+2026-03-04,Carrefour,-106.83,Mercado,Gasto,106.83,2026-03,2026-03
+2026-03-04,Padaria do Bairro,-26.25,Alimentacao,Gasto,26.25,2026-03,2026-03
+2026-03-05,Uber Eats,-43.19,Alimentacao,Gasto,43.19,2026-03,2026-03
+2026-03-05,Uber,-13.9,Transporte,Gasto,13.9,2026-03,2026-03
+2026-03-06,Farmacia Drogasil,-120.04,Saude,Gasto,120.04,2026-03,2026-03
+2026-03-06,iFood,-52.61,Alimentacao,Gasto,52.61,2026-03,2026-03
+2026-03-06,Padaria do Bairro,-27.52,Alimentacao,Gasto,27.52,2026-03,2026-03
+2026-03-06,Spotify,-21.9,Assinaturas,Gasto,21.9,2026-03,2026-03
+2026-03-07,Drogaria Sao Paulo,-112.05,Saude,Gasto,112.05,2026-03,2026-03
+2026-03-07,99 App,-38.27,Transporte,Gasto,38.27,2026-03,2026-03
+2026-03-07,iFood,-33.02,Alimentacao,Gasto,33.02,2026-03,2026-03
+2026-03-07,Carrefour,-56.8,Mercado,Gasto,56.8,2026-03,2026-03
+2026-03-08,iFood,-50.52,Alimentacao,Gasto,50.52,2026-03,2026-03
+2026-03-10,99 App,-26.46,Transporte,Gasto,26.46,2026-03,2026-03
+2026-03-10,Padaria do Bairro,-49.64,Alimentacao,Gasto,49.64,2026-03,2026-03
+2026-03-11,Posto Shell,-232.45,Transporte,Gasto,232.45,2026-03,2026-03
+2026-03-11,iFood,-71.92,Alimentacao,Gasto,71.92,2026-03,2026-03
+2026-03-11,Drogaria Sao Paulo,-52.86,Saude,Gasto,52.86,2026-03,2026-03
+2026-03-11,Padaria do Bairro,-33.73,Alimentacao,Gasto,33.73,2026-03,2026-03
+2026-03-12,Aluguel,-1500.0,Moradia,Gasto,1500.0,2026-03,2026-03
+2026-03-12,Spotify,-21.9,Assinaturas,Gasto,21.9,2026-03,2026-03
+2026-03-13,Uber Eats,-29.13,Alimentacao,Gasto,29.13,2026-03,2026-03
+2026-03-13,Internet Vivo,-99.9,Assinaturas,Gasto,99.9,2026-03,2026-03
+2026-03-13,Academia SmartFit,-109.9,Saude,Gasto,109.9,2026-03,2026-03
+2026-03-13,99 App,-8.68,Transporte,Gasto,8.68,2026-03,2026-03
+2026-03-14,Conta de Agua Sabesp,-88.72,Moradia,Gasto,88.72,2026-03,2026-03
+2026-03-14,Spotify,-21.9,Assinaturas,Gasto,21.9,2026-03,2026-03
+2026-03-15,iFood,-41.2,Alimentacao,Gasto,41.2,2026-03,2026-03
+2026-03-16,Netflix,-39.9,Assinaturas,Gasto,39.9,2026-03,2026-03
+2026-03-16,Academia SmartFit,-109.9,Saude,Gasto,109.9,2026-03,2026-03
+2026-03-17,99 App,-33.67,Transporte,Gasto,33.67,2026-03,2026-03
+2026-03-17,Salario - Empresa XYZ,4500.0,Receita,Receita,4500.0,2026-03,2026-03
+2026-03-17,iFood,-36.44,Alimentacao,Gasto,36.44,2026-03,2026-03
+2026-03-17,Amazon,-194.77,Compras,Gasto,194.77,2026-03,2026-03
+2026-03-17,Drogaria Sao Paulo,-30.6,Saude,Gasto,30.6,2026-03,2026-03
+2026-03-18,Posto Ipiranga,-225.37,Transporte,Gasto,225.37,2026-03,2026-03
+2026-03-18,99 App,-23.02,Transporte,Gasto,23.02,2026-03,2026-03
+2026-03-18,Farmacia Drogasil,-38.21,Saude,Gasto,38.21,2026-03,2026-03
+2026-03-19,Internet Vivo,-99.9,Assinaturas,Gasto,99.9,2026-03,2026-03
+2026-03-20,Posto Shell,-214.7,Transporte,Gasto,214.7,2026-03,2026-03
+2026-03-20,Drogaria Sao Paulo,-49.91,Saude,Gasto,49.91,2026-03,2026-03
+2026-03-20,Conta de Luz CPFL,-224.67,Moradia,Gasto,224.67,2026-03,2026-03
+2026-03-20,99 App,-39.64,Transporte,Gasto,39.64,2026-03,2026-03
+2026-03-20,Drogaria Sao Paulo,-118.86,Saude,Gasto,118.86,2026-03,2026-03
+2026-03-20,99 App,-21.46,Transporte,Gasto,21.46,2026-03,2026-03
+2026-03-20,iFood,-68.0,Alimentacao,Gasto,68.0,2026-03,2026-03
+2026-03-22,99 App,-27.89,Transporte,Gasto,27.89,2026-03,2026-03
+2026-03-23,Padaria do Bairro,-38.38,Alimentacao,Gasto,38.38,2026-03,2026-03
+2026-03-23,Padaria do Bairro,-15.5,Alimentacao,Gasto,15.5,2026-03,2026-03
+2026-03-23,Supermercado Pao de Acucar,-398.82,Mercado,Gasto,398.82,2026-03,2026-03
+2026-03-24,Spotify,-21.9,Assinaturas,Gasto,21.9,2026-03,2026-03
+2026-03-24,Farmacia Drogasil,-137.16,Saude,Gasto,137.16,2026-03,2026-03
+2026-03-24,Supermercado Pao de Acucar,-357.29,Mercado,Gasto,357.29,2026-03,2026-03
+2026-03-24,Uber Eats,-35.97,Alimentacao,Gasto,35.97,2026-03,2026-03
+2026-03-25,Uber,-38.7,Transporte,Gasto,38.7,2026-03,2026-03
+2026-03-25,99 App,-36.36,Transporte,Gasto,36.36,2026-03,2026-03
+2026-03-25,Netflix,-39.9,Assinaturas,Gasto,39.9,2026-03,2026-03
+2026-03-26,Carrefour,-336.77,Mercado,Gasto,336.77,2026-03,2026-03
+2026-03-27,Amazon Prime,-14.9,Assinaturas,Gasto,14.9,2026-03,2026-03
+2026-03-27,Magazine Luiza,-1470.92,Compras,Gasto,1470.92,2026-03,2026-03
+2026-03-27,iFood,-37.37,Alimentacao,Gasto,37.37,2026-03,2026-03
+2026-03-28,Conta de Agua Sabesp,-93.41,Moradia,Gasto,93.41,2026-03,2026-03
+2026-03-28,Padaria do Bairro,-24.15,Alimentacao,Gasto,24.15,2026-03,2026-03
+2026-03-29,Padaria do Bairro,-30.75,Alimentacao,Gasto,30.75,2026-03,2026-03
+2026-03-30,iFood,-63.48,Alimentacao,Gasto,63.48,2026-03,2026-03
+2026-03-30,Netflix,-39.9,Assinaturas,Gasto,39.9,2026-03,2026-03
+2026-03-31,iFood,-80.89,Alimentacao,Gasto,80.89,2026-03,2026-03
+2026-03-31,iFood,-66.02,Alimentacao,Gasto,66.02,2026-03,2026-03
+2026-03-31,Restaurante Outback,-100.58,Alimentacao,Gasto,100.58,2026-03,2026-03
+2026-03-31,99 App,-11.16,Transporte,Gasto,11.16,2026-03,2026-03
+2026-04-01,Supermercado Pao de Acucar,-184.0,Mercado,Gasto,184.0,2026-04,2026-04
+2026-04-01,Amazon,-638.89,Compras,Gasto,638.89,2026-04,2026-04
+2026-04-01,Farmacia Drogasil,-21.67,Saude,Gasto,21.67,2026-04,2026-04
+2026-04-02,Supermercado Pao de Acucar,-379.56,Mercado,Gasto,379.56,2026-04,2026-04
+2026-04-03,99 App,-13.96,Transporte,Gasto,13.96,2026-04,2026-04
+2026-04-03,iFood,-44.7,Alimentacao,Gasto,44.7,2026-04,2026-04
+2026-04-03,Uber,-42.61,Transporte,Gasto,42.61,2026-04,2026-04
+2026-04-04,Farmacia Drogasil,-123.64,Saude,Gasto,123.64,2026-04,2026-04
+2026-04-04,Uber Eats,-38.59,Alimentacao,Gasto,38.59,2026-04,2026-04
+2026-04-05,Posto Ipiranga,-103.52,Transporte,Gasto,103.52,2026-04,2026-04
+2026-04-05,99 App,-25.87,Transporte,Gasto,25.87,2026-04,2026-04
+2026-04-05,Netflix,-39.9,Assinaturas,Gasto,39.9,2026-04,2026-04
+2026-04-05,Uber Eats,-62.62,Alimentacao,Gasto,62.62,2026-04,2026-04
+2026-04-05,Drogaria Sao Paulo,-45.37,Saude,Gasto,45.37,2026-04,2026-04
+2026-04-05,Netflix,-39.9,Assinaturas,Gasto,39.9,2026-04,2026-04
+2026-04-06,iFood,-86.4,Alimentacao,Gasto,86.4,2026-04,2026-04
+2026-04-07,Posto Shell,-293.74,Transporte,Gasto,293.74,2026-04,2026-04
+2026-04-07,Posto Shell,-142.04,Transporte,Gasto,142.04,2026-04,2026-04
+2026-04-07,Uber Eats,-60.23,Alimentacao,Gasto,60.23,2026-04,2026-04
+2026-04-08,Restaurante Outback,-145.36,Alimentacao,Gasto,145.36,2026-04,2026-04
+2026-04-09,Carrefour,-114.63,Mercado,Gasto,114.63,2026-04,2026-04
+2026-04-09,Padaria do Bairro,-19.63,Alimentacao,Gasto,19.63,2026-04,2026-04
+2026-04-09,Farmacia Drogasil,-80.01,Saude,Gasto,80.01,2026-04,2026-04
+2026-04-09,Academia SmartFit,-109.9,Saude,Gasto,109.9,2026-04,2026-04
+2026-04-09,Padaria do Bairro,-49.2,Alimentacao,Gasto,49.2,2026-04,2026-04
+2026-04-10,Uber,-23.55,Transporte,Gasto,23.55,2026-04,2026-04
+2026-04-10,Padaria do Bairro,-36.89,Alimentacao,Gasto,36.89,2026-04,2026-04
+2026-04-11,iFood,-86.17,Alimentacao,Gasto,86.17,2026-04,2026-04
+2026-04-11,Uber,-30.78,Transporte,Gasto,30.78,2026-04,2026-04
+2026-04-11,Internet Vivo,-99.9,Assinaturas,Gasto,99.9,2026-04,2026-04
+2026-04-11,Internet Vivo,-99.9,Assinaturas,Gasto,99.9,2026-04,2026-04
+2026-04-12,Cinema Cinemark,-44.87,Lazer,Gasto,44.87,2026-04,2026-04
+2026-04-13,Aluguel,-1500.0,Moradia,Gasto,1500.0,2026-04,2026-04
+2026-04-13,Posto Shell,-112.19,Transporte,Gasto,112.19,2026-04,2026-04
+2026-04-14,Amazon,-387.95,Compras,Gasto,387.95,2026-04,2026-04
+2026-04-14,Conta de Agua Sabesp,-59.16,Moradia,Gasto,59.16,2026-04,2026-04
+2026-04-14,iFood,-64.87,Alimentacao,Gasto,64.87,2026-04,2026-04
+2026-04-14,Netflix,-39.9,Assinaturas,Gasto,39.9,2026-04,2026-04
+2026-04-15,Conta de Luz CPFL,-230.6,Moradia,Gasto,230.6,2026-04,2026-04
+2026-04-15,99 App,-9.22,Transporte,Gasto,9.22,2026-04,2026-04
+2026-04-16,Posto Shell,-129.51,Transporte,Gasto,129.51,2026-04,2026-04
+2026-04-16,Academia SmartFit,-109.9,Saude,Gasto,109.9,2026-04,2026-04
+2026-04-16,iFood,-83.36,Alimentacao,Gasto,83.36,2026-04,2026-04
+2026-04-16,Salario - Empresa XYZ,4500.0,Receita,Receita,4500.0,2026-04,2026-04
+2026-04-16,Padaria do Bairro,-25.24,Alimentacao,Gasto,25.24,2026-04,2026-04
+2026-04-16,Amazon,-553.86,Compras,Gasto,553.86,2026-04,2026-04
+2026-04-16,Padaria do Bairro,-35.67,Alimentacao,Gasto,35.67,2026-04,2026-04
+2026-04-17,Spotify,-21.9,Assinaturas,Gasto,21.9,2026-04,2026-04
+2026-04-17,Uber,-15.05,Transporte,Gasto,15.05,2026-04,2026-04
+2026-04-19,Netflix,-39.9,Assinaturas,Gasto,39.9,2026-04,2026-04
+2026-04-19,Magazine Luiza,-1002.02,Compras,Gasto,1002.02,2026-04,2026-04
+2026-04-19,Netflix,-39.9,Assinaturas,Gasto,39.9,2026-04,2026-04
+2026-04-20,Netflix,-39.9,Assinaturas,Gasto,39.9,2026-04,2026-04
+2026-04-20,iFood,-46.4,Alimentacao,Gasto,46.4,2026-04,2026-04
+2026-04-20,Spotify,-21.9,Assinaturas,Gasto,21.9,2026-04,2026-04
+2026-04-21,99 App,-19.17,Transporte,Gasto,19.17,2026-04,2026-04
+2026-04-21,Drogaria Sao Paulo,-62.77,Saude,Gasto,62.77,2026-04,2026-04
+2026-04-23,Padaria do Bairro,-17.73,Alimentacao,Gasto,17.73,2026-04,2026-04
+2026-04-23,Padaria do Bairro,-37.73,Alimentacao,Gasto,37.73,2026-04,2026-04
+2026-04-25,Farmacia Drogasil,-173.95,Saude,Gasto,173.95,2026-04,2026-04
+2026-04-25,Carrefour,-108.68,Mercado,Gasto,108.68,2026-04,2026-04
+2026-04-25,iFood,-66.21,Alimentacao,Gasto,66.21,2026-04,2026-04
+2026-04-26,Padaria do Bairro,-46.11,Alimentacao,Gasto,46.11,2026-04,2026-04
+2026-04-27,Farmacia Drogasil,-48.0,Saude,Gasto,48.0,2026-04,2026-04
+2026-04-27,Amazon,-496.86,Compras,Gasto,496.86,2026-04,2026-04
+2026-04-27,Padaria do Bairro,-45.06,Alimentacao,Gasto,45.06,2026-04,2026-04
+2026-04-28,Drogaria Sao Paulo,-70.04,Saude,Gasto,70.04,2026-04,2026-04
+2026-04-28,99 App,-26.62,Transporte,Gasto,26.62,2026-04,2026-04
+2026-04-28,Uber Eats,-38.74,Alimentacao,Gasto,38.74,2026-04,2026-04
+2026-04-28,Farmacia Drogasil,-93.15,Saude,Gasto,93.15,2026-04,2026-04
+2026-04-29,Aluguel,-1500.0,Moradia,Gasto,1500.0,2026-04,2026-04
+2026-04-29,Farmacia Drogasil,-195.42,Saude,Gasto,195.42,2026-04,2026-04
+2026-04-30,Uber,-33.64,Transporte,Gasto,33.64,2026-04,2026-04
+2026-04-30,Carrefour,-210.46,Mercado,Gasto,210.46,2026-04,2026-04
+2026-05-01,Supermercado Pao de Acucar,-314.76,Mercado,Gasto,314.76,2026-05,2026-05
+2026-05-01,Farmacia Drogasil,-184.08,Saude,Gasto,184.08,2026-05,2026-05
+2026-05-01,Padaria do Bairro,-46.96,Alimentacao,Gasto,46.96,2026-05,2026-05
+2026-05-02,Supermercado Pao de Acucar,-306.53,Mercado,Gasto,306.53,2026-05,2026-05
+2026-05-02,Padaria do Bairro,-34.98,Alimentacao,Gasto,34.98,2026-05,2026-05
+2026-05-04,Carrefour,-255.57,Mercado,Gasto,255.57,2026-05,2026-05
+2026-05-04,Padaria do Bairro,-12.09,Alimentacao,Gasto,12.09,2026-05,2026-05
+2026-05-05,Padaria do Bairro,-12.78,Alimentacao,Gasto,12.78,2026-05,2026-05
+2026-05-05,Magazine Luiza,-345.22,Compras,Gasto,345.22,2026-05,2026-05
+2026-05-06,Uber,-29.66,Transporte,Gasto,29.66,2026-05,2026-05
+2026-05-06,iFood,-87.26,Alimentacao,Gasto,87.26,2026-05,2026-05
+2026-05-07,Carrefour,-273.05,Mercado,Gasto,273.05,2026-05,2026-05
+2026-05-07,iFood,-73.98,Alimentacao,Gasto,73.98,2026-05,2026-05
+2026-05-07,Padaria do Bairro,-47.09,Alimentacao,Gasto,47.09,2026-05,2026-05
+2026-05-08,Restaurante Outback,-153.94,Alimentacao,Gasto,153.94,2026-05,2026-05
+2026-05-09,Cinema Cinemark,-57.28,Lazer,Gasto,57.28,2026-05,2026-05
+2026-05-09,iFood,-88.07,Alimentacao,Gasto,88.07,2026-05,2026-05
+2026-05-10,Padaria do Bairro,-45.28,Alimentacao,Gasto,45.28,2026-05,2026-05
+2026-05-10,Amazon Prime,-14.9,Assinaturas,Gasto,14.9,2026-05,2026-05
+2026-05-11,Cinema Cinemark,-47.47,Lazer,Gasto,47.47,2026-05,2026-05
+2026-05-11,Amazon,-783.32,Compras,Gasto,783.32,2026-05,2026-05
+2026-05-11,iFood,-24.71,Alimentacao,Gasto,24.71,2026-05,2026-05
+2026-05-11,Supermercado Pao de Acucar,-150.48,Mercado,Gasto,150.48,2026-05,2026-05
+2026-05-12,Aluguel,-1500.0,Moradia,Gasto,1500.0,2026-05,2026-05
+2026-05-12,Carrefour,-51.35,Mercado,Gasto,51.35,2026-05,2026-05
+2026-05-12,Padaria do Bairro,-12.76,Alimentacao,Gasto,12.76,2026-05,2026-05
+2026-05-12,Carrefour,-208.81,Mercado,Gasto,208.81,2026-05,2026-05
+2026-05-13,Supermercado Pao de Acucar,-292.45,Mercado,Gasto,292.45,2026-05,2026-05
+2026-05-13,Internet Vivo,-99.9,Assinaturas,Gasto,99.9,2026-05,2026-05
+2026-05-14,Carrefour,-267.48,Mercado,Gasto,267.48,2026-05,2026-05
+2026-05-14,Supermercado Pao de Acucar,-282.29,Mercado,Gasto,282.29,2026-05,2026-05
+2026-05-14,99 App,-9.26,Transporte,Gasto,9.26,2026-05,2026-05
+2026-05-14,Carrefour,-291.04,Mercado,Gasto,291.04,2026-05,2026-05
+2026-05-15,Uber Eats,-32.11,Alimentacao,Gasto,32.11,2026-05,2026-05
+2026-05-15,Padaria do Bairro,-34.47,Alimentacao,Gasto,34.47,2026-05,2026-05
+2026-05-16,Magazine Luiza,-644.47,Compras,Gasto,644.47,2026-05,2026-05
+2026-05-16,Salario - Empresa XYZ,4500.0,Receita,Receita,4500.0,2026-05,2026-05
+2026-05-17,Conta de Agua Sabesp,-109.79,Moradia,Gasto,109.79,2026-05,2026-05
+2026-05-18,Aluguel,-1500.0,Moradia,Gasto,1500.0,2026-05,2026-05
+2026-05-18,Posto Ipiranga,-127.75,Transporte,Gasto,127.75,2026-05,2026-05
+2026-05-18,Netflix,-39.9,Assinaturas,Gasto,39.9,2026-05,2026-05
+2026-05-18,iFood,-74.83,Alimentacao,Gasto,74.83,2026-05,2026-05
+2026-05-18,Padaria do Bairro,-38.84,Alimentacao,Gasto,38.84,2026-05,2026-05
+2026-05-19,Spotify,-21.9,Assinaturas,Gasto,21.9,2026-05,2026-05
+2026-05-19,Conta de Luz CPFL,-116.42,Moradia,Gasto,116.42,2026-05,2026-05
+2026-05-19,Supermercado Pao de Acucar,-288.96,Mercado,Gasto,288.96,2026-05,2026-05
+2026-05-19,Academia SmartFit,-109.9,Saude,Gasto,109.9,2026-05,2026-05
+2026-05-20,Supermercado Pao de Acucar,-135.16,Mercado,Gasto,135.16,2026-05,2026-05
+2026-05-20,Posto Ipiranga,-212.17,Transporte,Gasto,212.17,2026-05,2026-05
+2026-05-20,Padaria do Bairro,-21.35,Alimentacao,Gasto,21.35,2026-05,2026-05
+2026-05-21,Uber,-23.96,Transporte,Gasto,23.96,2026-05,2026-05
+2026-05-21,iFood,-44.75,Alimentacao,Gasto,44.75,2026-05,2026-05
+2026-05-23,Conta de Luz CPFL,-155.87,Moradia,Gasto,155.87,2026-05,2026-05
+2026-05-23,Drogaria Sao Paulo,-24.11,Saude,Gasto,24.11,2026-05,2026-05
+2026-05-24,Supermercado Pao de Acucar,-166.66,Mercado,Gasto,166.66,2026-05,2026-05
+2026-05-24,Uber,-19.53,Transporte,Gasto,19.53,2026-05,2026-05
+2026-05-24,Posto Ipiranga,-196.92,Transporte,Gasto,196.92,2026-05,2026-05
+2026-05-24,Cinema Cinemark,-34.67,Lazer,Gasto,34.67,2026-05,2026-05
+2026-05-24,Uber,-24.78,Transporte,Gasto,24.78,2026-05,2026-05
+2026-05-24,Uber Eats,-50.28,Alimentacao,Gasto,50.28,2026-05,2026-05
+2026-05-24,Uber Eats,-67.37,Alimentacao,Gasto,67.37,2026-05,2026-05
+2026-05-24,Conta de Agua Sabesp,-87.01,Moradia,Gasto,87.01,2026-05,2026-05
+2026-05-25,Posto Shell,-219.58,Transporte,Gasto,219.58,2026-05,2026-05
+2026-05-25,Academia SmartFit,-109.9,Saude,Gasto,109.9,2026-05,2026-05
+2026-05-25,Amazon Prime,-14.9,Assinaturas,Gasto,14.9,2026-05,2026-05
+2026-05-25,Restaurante Outback,-223.28,Alimentacao,Gasto,223.28,2026-05,2026-05
+2026-05-25,Carrefour,-266.01,Mercado,Gasto,266.01,2026-05,2026-05
+2026-05-26,iFood,-43.0,Alimentacao,Gasto,43.0,2026-05,2026-05
+2026-05-27,Uber,-43.76,Transporte,Gasto,43.76,2026-05,2026-05
+2026-05-28,Cinema Cinemark,-39.7,Lazer,Gasto,39.7,2026-05,2026-05
+2026-05-28,Supermercado Pao de Acucar,-228.29,Mercado,Gasto,228.29,2026-05,2026-05
+2026-05-29,Amazon,-322.75,Compras,Gasto,322.75,2026-05,2026-05
+2026-05-29,Padaria do Bairro,-44.71,Alimentacao,Gasto,44.71,2026-05,2026-05
+2026-05-31,Internet Vivo,-99.9,Assinaturas,Gasto,99.9,2026-05,2026-05
+2026-05-31,iFood,-74.07,Alimentacao,Gasto,74.07,2026-05,2026-05
+2026-05-31,Uber Eats,-46.73,Alimentacao,Gasto,46.73,2026-05,2026-05
+2026-05-31,Internet Vivo,-99.9,Assinaturas,Gasto,99.9,2026-05,2026-05
+2026-06-02,Supermercado Pao de Acucar,-208.74,Mercado,Gasto,208.74,2026-06,2026-06
+2026-06-02,Posto Shell,-279.75,Transporte,Gasto,279.75,2026-06,2026-06
+2026-06-03,Restaurante Outback,-152.44,Alimentacao,Gasto,152.44,2026-06,2026-06
+2026-06-03,Amazon,-572.77,Compras,Gasto,572.77,2026-06,2026-06
+2026-06-03,Uber Eats,-66.8,Alimentacao,Gasto,66.8,2026-06,2026-06
+2026-06-03,Posto Shell,-248.58,Transporte,Gasto,248.58,2026-06,2026-06
+2026-06-03,Drogaria Sao Paulo,-94.61,Saude,Gasto,94.61,2026-06,2026-06
+2026-06-03,iFood,-86.15,Alimentacao,Gasto,86.15,2026-06,2026-06
+2026-06-03,Posto Shell,-292.41,Transporte,Gasto,292.41,2026-06,2026-06
+2026-06-04,iFood,-65.76,Alimentacao,Gasto,65.76,2026-06,2026-06
+2026-06-04,Supermercado Pao de Acucar,-115.39,Mercado,Gasto,115.39,2026-06,2026-06
+2026-06-05,Farmacia Drogasil,-99.86,Saude,Gasto,99.86,2026-06,2026-06
+2026-06-05,Restaurante Outback,-191.83,Alimentacao,Gasto,191.83,2026-06,2026-06
+2026-06-06,Conta de Luz CPFL,-125.01,Moradia,Gasto,125.01,2026-06,2026-06
+2026-06-06,Supermercado Pao de Acucar,-233.56,Mercado,Gasto,233.56,2026-06,2026-06
+2026-06-08,Padaria do Bairro,-28.57,Alimentacao,Gasto,28.57,2026-06,2026-06
+2026-06-08,Amazon Prime,-14.9,Assinaturas,Gasto,14.9,2026-06,2026-06
+2026-06-08,99 App,-25.89,Transporte,Gasto,25.89,2026-06,2026-06
+2026-06-09,Supermercado Pao de Acucar,-358.11,Mercado,Gasto,358.11,2026-06,2026-06
+2026-06-09,99 App,-12.95,Transporte,Gasto,12.95,2026-06,2026-06
+2026-06-10,iFood,-61.84,Alimentacao,Gasto,61.84,2026-06,2026-06
+2026-06-10,Uber Eats,-59.22,Alimentacao,Gasto,59.22,2026-06,2026-06
+2026-06-11,Posto Shell,-146.3,Transporte,Gasto,146.3,2026-06,2026-06
+2026-06-11,Padaria do Bairro,-15.55,Alimentacao,Gasto,15.55,2026-06,2026-06
+2026-06-12,Restaurante Outback,-81.22,Alimentacao,Gasto,81.22,2026-06,2026-06
+2026-06-12,Farmacia Drogasil,-74.13,Saude,Gasto,74.13,2026-06,2026-06
+2026-06-13,Uber,-19.94,Transporte,Gasto,19.94,2026-06,2026-06
+2026-06-14,Carrefour,-73.47,Mercado,Gasto,73.47,2026-06,2026-06
