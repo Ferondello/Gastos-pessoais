@@ -130,7 +130,8 @@ def g_fluxo_mensal(df: pd.DataFrame) -> go.Figure:
                     line=dict(color=COR_SALDO, width=3), marker=dict(size=7))
     fig.update_layout(**LAYOUT_BASE, barmode="group",
                       title="Fluxo de Caixa Mensal",
-                      legend=dict(orientation="h", y=1.12, x=0))
+                      legend=dict(orientation="h", y=-0.18, x=0))
+    fig.update_layout(margin=dict(l=40, r=20, t=50, b=70))
     fig.update_yaxes(gridcolor="rgba(255,255,255,0.08)", tickprefix="R$ ")
     return fig
 
@@ -211,14 +212,20 @@ def g_heatmap(df: pd.DataFrame) -> go.Figure:
 
 
 def g_top_transacoes(df: pd.DataFrame) -> go.Figure:
-    """As 12 maiores transacoes individuais. Analise de concentracao."""
-    top = df[df["tipo"] == "Gasto"].nlargest(12, "valor_abs").iloc[::-1]
+    """As 12 maiores transacoes individuais. Analise de concentracao.
+
+    Ignora o aluguel: por ser um gasto fixo e recorrente, ele dominaria o
+    ranking e esconderia os gastos pontuais que realmente valem analisar.
+    """
+    gastos = df[df["tipo"] == "Gasto"]
+    gastos = gastos[~gastos["descricao"].str.contains("aluguel", case=False, na=False)]
+    top = gastos.nlargest(12, "valor_abs").iloc[::-1]
     rotulos = top["data"].dt.strftime("%d/%m") + " · " + top["descricao"]
     fig = go.Figure(go.Bar(
         x=top["valor_abs"], y=rotulos, orientation="h",
         marker_color=COR_GASTO,
         text=[brl(v) for v in top["valor_abs"]], textposition="auto"))
-    fig.update_layout(**LAYOUT_BASE, title="Maiores Gastos Individuais")
+    fig.update_layout(**LAYOUT_BASE, title="Maiores Gastos Individuais (exceto aluguel)")
     fig.update_layout(margin=dict(l=220, r=20, t=50, b=40))
     fig.update_xaxes(gridcolor="rgba(255,255,255,0.08)", tickprefix="R$ ")
     return fig
@@ -283,7 +290,8 @@ def g_fixo_variavel(df: pd.DataFrame) -> go.Figure:
                     marker_color="#4d96ff")
     fig.update_layout(**LAYOUT_BASE, barmode="stack",
                       title="Gastos Fixos x Variaveis por Mes",
-                      legend=dict(orientation="h", y=1.12))
+                      legend=dict(orientation="h", y=-0.18))
+    fig.update_layout(margin=dict(l=40, r=20, t=50, b=70))
     fig.update_yaxes(gridcolor="rgba(255,255,255,0.08)", tickprefix="R$ ")
     return fig
 
